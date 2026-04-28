@@ -96,20 +96,6 @@ brailleTables = {
 		"output": True,
 		"input": False,
 	},
-	"zz-nosp.ctb": {
-		# Translators: Name of the XingYi braille (without bopomofo) translation table
-		"displayName": _("Chinese XingYi Braille (without bopomofo)"),
-		"contracted": False,
-		"output": True,
-		"input": False,
-	},
-	"zzh-tw---char.ctb": {
-		# Translators: Name of the XingYi braille translation table (helper version for character descriptions)
-		"displayName": _("Chinese XingYi Braille (helper version for character descriptions)"),
-		"contracted": False,
-		"output": True,
-		"input": False,
-	},
 }
 
 # Custom speech symbol dictionaries

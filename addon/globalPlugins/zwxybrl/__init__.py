@@ -18,8 +18,6 @@ addonHandler.initTranslation()
 xybrl_bimap = {
     "zh-tw.ctb": "zzh-tw---ncb_che.ctb",
     "zzh-tw---ncb_che.ctb": "zh-tw.ctb",
-    "zz-nosp.ctb": "zh-tw.ctb",
-    "zzh-tw---char.ctb": "zh-tw.ctb",
 }
 
 class CustomCharacterDescriptions(characterProcessing.CharacterDescriptions):
