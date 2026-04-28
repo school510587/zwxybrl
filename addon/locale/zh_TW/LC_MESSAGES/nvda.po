@@ -5,20 +5,20 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: zwxybrl 24.10\n"
+"Project-Id-Version: zwxybrl 26.04\n"
 "Report-Msgid-Bugs-To: nvda-translations@groups.io\n"
-"POT-Creation-Date: 2024-10-22 05:15+0800\n"
-"PO-Revision-Date: 2024-10-22 05:23+0800\n"
+"POT-Creation-Date: 2026-04-29 00:42+0800\n"
+"PO-Revision-Date: 2026-04-29 00:48+0800\n"
 "Last-Translator: \n"
 "Language-Team: NVDA-Taiwan Volunteers Team\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.2.3\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Poedit 3.9\n"
 
-#: addon\globalPlugins\zwxybrl\__init__.py:50
+#: addon\globalPlugins\zwxybrl\__init__.py:54
 msgid "Quickly switches between XingYi braille and the current braille"
 msgstr "快速在形義點字與目前的點字之間切換"
 
@@ -30,7 +30,7 @@ msgstr "點字輸出轉譯表已經改變成：{0}"
 #. Add-on summary, usually the user visible name of the addon.
 #. Translators: Summary for this add-on
 #. to be shown on installation and add-on information found in Add-ons Manager.
-#. Translators: Name of the braille translation table provided by the add-on
+#. Translators: Name of the XingYi braille translation table
 #: buildVars.py:23 buildVars.py:94
 msgid "Chinese XingYi Braille"
 msgstr "中文形義點字"
