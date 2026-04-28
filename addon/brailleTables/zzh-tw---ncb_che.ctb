@@ -1,11 +1,201 @@
-# zzh-tw---ncb_che.ctb 條灣倉頡形義點字表
+# zzh-tw---ncb_che.ctb: 形義點字檔
+#====letter 倉頡字母
+noback correct "日a⠀" "日a⠀"
+noback correct "月b⠀" "月b⠀"
+noback correct "金c⠀" "金c⠀"
+noback correct "釒c2⠀" "釒c2⠀"
+noback correct "木d⠀" "木d⠀"
+noback correct "水e⠀" "水e⠀"
+noback correct "火f⠀" "火f⠀"
+noback correct "土g⠀" "土g⠀"
+noback correct "竹h⠀" "竹h⠀"
+noback correct "戈i⠀" "戈i⠀"
+noback correct "十j⠀" "十j⠀"
+noback correct "大k⠀" "大k⠀"
+noback correct "中l⠀" "中l⠀"
+noback correct "一m⠀" "一m⠀"
+noback correct "弓n⠀" "弓n⠀"
+noback correct "人o⠀" "人o⠀"
+noback correct "心p⠀" "心p⠀"
+noback correct "手q⠀" "手q⠀"
+noback correct "口r⠀" "口r⠀"
+noback correct "尸s⠀" "尸s⠀"
+noback correct "廿t⠀" "廿t⠀"
+noback correct "山u⠀" "山u⠀"
+noback correct "女v⠀" "女v⠀"
+noback correct "田w⠀" "田w⠀"
+noback correct "卜y⠀" "卜y⠀"
+#here 倉頡字母
 
-#==== crazy start
-#==== 中日韓相容表意文字（U+F900-U+FAFF）
+#====輔助字形
+noback correct "工m,l,m_z,z,m⠀" "工mlm_m⠀"
+noback correct "匕u,h_z,z,p⠀" "匕uh_p⠀"
+noback correct "士j,m_z,z,g⠀" "士jm_g⠀"
+
+#====處理 z 的點字顯示
+#【夕陽的「夕@z,n,i⠀」】
+noback correct "「夕@z,n,i⠀」" "「夕@ni⠀」"
+#【而且的「而m@z,b,l,l⠀」】
+noback correct "「而m@z,b,l,l⠀」" "「而m@bll⠀」"
+#【地支酉的「酉m,c,@z,w,m⠀」】
+noback correct "「酉m,c,@z,w,m⠀」" "「酉mc@wm⠀」"
+#【毛巾的「巾l@z,b⠀」】
+noback correct "「巾l@z,b⠀」" "「巾l@b⠀」"
+#【點橫點⠀y@z,i】
+noback correct "y@z,i】" "y@i】"
+#【瓦片的「瓦m,v@z,n,i⠀」】
+noback correct "「瓦m,v@z,n,i⠀」" "「瓦mv@ni⠀」"
+#【過字頭⠀b@zb】
+noback correct "b@zb】" "b@b】"
+noback correct "s,i,z,m】" "s,i@m】"
+#【齒字底⠀@zu,o,o】
+noback correct "「歹m@z,n,i⠀」" "「歹m@ni⠀」"
+noback correct "@zu,o,o】" "@uoo】"
+noback correct "「角n@z,B,G⠀」" "「角n@BG⠀」"
+#【泛舟的「舟h,b@z,,y,i⠀」】
+noback correct "舟h,b@z,,y,i⠀" "舟hb@yi⠀"
+noback correct "几h@z,n⠀" "几h@n⠀"
+noback correct "又n,k_z,z,e⠀" "又nk_e⠀"
+#【雨傘的「雨m,l@z,b,y⠀」】
+noback correct "雨m,l@z,b,y⠀" "雨ml@by⠀"
+noback correct "酉m,c,@z,w,m⠀" "酉mc@wm⠀"
+noback correct "「啇y,c@z,b,r2」" "「啇yc@br2⠀」"
+
+#====test 嘗試使用unicode 點字處理定義
+#noback correct "【「飠」字旁⠀o,i】，" "⠯⠀⠰⠤⠀⠊⠱⠂⠕⠊⠁⠊⠀⠤⠆⠀⠓⠱⠐⠚⡝⡙⠀⠏⠭⠂⡽⠃⡽⡓⡎⠀⠽⠀⠆⠀"
+
+#====liu 原本是蝦米字根的定義修正
+#noback correct "【部首黽的「黽r,x,u⠀」】" "【「黽rxu⠀」】"
+noback correct "「黽r,x,u⠀」" "「黽rxu⠀」"
+noback correct "「开m,t2⠀」" "「开mt2⠀」"
+noback correct "「乃n,h,s⠀」" "「乃nhs⠀」"
+noback correct "「身h,x,h⠀」" "「身hxh⠀」"
+noback correct "「言y,M,M,r⠀」" "「言yMMr⠀」"
+noback correct "「寸d,i⠀」" "「寸di⠀」"
+noback correct "「生h,q,m⠀」" "「生hqm⠀」"
+noback correct "「巾l,b⠀」" "「巾lb⠀」"
+noback correct "「臼h,x⠀」" "「臼hx⠀」"
+noback correct "「千h,j⠀」" "「千hj⠀」"
+noback correct "「目b,u⠀」" "「目bu⠀」"
+noback correct "「王m,g⠀」" "「王mg⠀」"
+noback correct "「冊b,t2⠀」" "「冊bt2⠀」"
+noback correct "「力k,s⠀」" "「力ks⠀」"
+noback correct "「干m,」" "「干mj⠀」"
+noback correct "「予n,i,N,N⠀」" "「予niNN⠀」"
+noback correct "「皿b,t⠀」" "「皿bt⠀」"
+noback correct "「于m,d⠀」" "「于md⠀」"
+noback correct "「丑_n,g⠀」" "「丑_ng⠀」"
+noback correct "「里w,G⠀」" "「里wG⠀」"
+noback correct "「六y,c⠀」" "「六yc⠀」"
+noback correct "「屯p,u⠀」" "「屯pu⠀」"
+noback correct "「夾k,o,o⠀」" "「夾koo⠀」"
+noback correct "「气o,m,n3⠀」" "「气omn3⠀」"
+noback correct "「爪h,l,o⠀」" "「爪hlo⠀」"
+noback correct "「髟s,i,H,H,H⠀」" "「髟siHHH⠀」"
+noback correct "「离Y,U,K,b⠀」" "「离YUKb⠀」"
+noback correct "「食o,i,A,V⠀」" "「食oiAV⠀」"
+noback correct "「尹s,k⠀」" "「尹sk⠀」"
+noback correct "「五m,D,M⠀」" "「五mDM⠀」"
+noback correct "「丰q,j⠀」" "「丰qj⠀」"
+noback correct "「央l,b,k⠀」" "「央lbk⠀」"
+noback correct "「永i,n,e⠀」" "「永ine⠀」"
+noback correct "「巴a,u⠀」" "「巴au⠀」"
+noback correct "「聿l,q⠀」" "「聿lq⠀」"
+noback correct "「飠o,i,a,i⠀」" "「飠oiai⠀」"
+noback correct "「片l,l,m,l⠀」" "「片llml⠀」"
+noback correct "「斗y,j⠀」" "「斗yj⠀」"
+noback correct "「寅j,M,l,C⠀」" "「寅jMlC⠀」"
+noback correct "「氏h,v,p⠀」" "「氏hvp⠀」"
+noback correct "「亞m,l,l,m⠀」" "「亞mllm⠀」"
+noback correct "「兼t,x,c⠀」" "「兼txc⠀」"
+noback correct "「甘t,M⠀」" "「甘tM⠀」"
+noback correct "「乎h,F,d⠀」" "「乎hFd⠀」"
+noback correct "「黃t,m,w,c⠀」" "「黃tmwc⠀」"
+noback correct "「氶n,e⠀」" "「氶ne⠀」"
+noback correct "「耒q,d⠀」" "「耒qd⠀」"
+noback correct "「不m,f⠀」" "「不mf⠀」"
+noback correct "「升h,t⠀」" "「升ht⠀」"
+noback correct "「乇h,p⠀」" "「乇hp⠀」"
+noback correct "「丈j,k⠀」" "「丈jk⠀」"
+noback correct "「釆h,f,d2⠀」" "「釆Hfd2⠀」"
+noback correct "「巫m,o,o⠀」" "「巫moo⠀」"
+noback correct "「史l,k⠀」" "「史lk⠀」"
+noback correct "「鬼h,i⠀」" "「鬼_hi⠀」"
+noback correct "「立y,t⠀」" "「立yt⠀」"
+noback correct "「與h,x,Y,C⠀」" "「與hxYC⠀」"
+noback correct "「尢k,u2⠀」" "「尢ku2⠀」"
+noback correct "「子n,d⠀」" "「子nd⠀」"
+noback correct "「方y,h,s⠀」" "「方yhs⠀」"
+noback correct "「弗l,l,n⠀」" "「弗lln⠀」"
+noback correct "「至m,i,g⠀」" "「至mig⠀」"
+noback correct "「糸v,i,f⠀」" "「糸vif⠀」"
+noback correct "「上y,m⠀」" "「上ym⠀」"
+noback correct "「旡m,v,k,u⠀」" "「旡mvku⠀」"
+noback correct "「亡y,v⠀」" "「亡yv⠀」"
+noback correct "「西m,C,W⠀」" "「西mCW⠀」"
+noback correct "「云m,m,i⠀」" "「云mmi⠀」"
+noback correct "「我h,q,i⠀」" "「我hqi⠀」"
+noback correct "「曲t,w2⠀」" "「曲tw2⠀」"
+noback correct "「耳s,j⠀」" "「耳_sj⠀」"
+noback correct "「豆m,r,t⠀」" "「豆mrt⠀」"
+noback correct "「米f,d⠀」" "「米fd⠀」"
+noback correct "「車j,w,j⠀」" "「車jwj⠀」"
+noback correct "「丸k,n,I⠀」" "「丸knI⠀」"
+noback correct "「釆H,f,d2⠀」" "「釆Hfd2⠀」"
+noback correct "「隹o,g2⠀」" "「隹_og2⠀」"
+#noback correct "「虫l,m,i⠀」" "「虫lmi⠀」"
+noback correct "「虫l,m,i⠀」" "「b&1lmi⠀」"
+noback correct "「壬h,g⠀」" "「壬hg⠀」"
+noback correct "「瓜h,i,o⠀」" "「瓜hio⠀」"
+noback correct "「鬥l,n⠀」" "「鬥_ln⠀」"
+noback correct "「門a,n⠀」" "「門_an⠀」"
+noback correct "「下m,y⠀」" "「下my⠀」"
+noback correct "「矛n,in,h⠀」" "「矛ninh⠀」"
+noback correct "「臣s,l,s,l⠀」" "「臣slsl⠀」"
+noback correct "「午o,j2⠀」" "「午oj2⠀」"
+noback correct "「川l,l,l⠀」" "「川lll⠀」"
+noback correct "「比p,p⠀」" "「比pp⠀」"
+noback correct "「也p,d⠀」" "「也pd⠀」"
+noback correct "「干m,j⠀」" "「干mj⠀」"
+noback correct "「甫i,j,b⠀」" "「甫ijb⠀」"
+noback correct "「皮d,h,e⠀」" "「皮dhe⠀」"
+noback correct "「且b,m⠀」" "「且bm⠀」"
+noback correct "「止y,l,m⠀」" "「止ylm⠀」"
+noback correct "「毛h,q,u⠀」" "「毛hqu⠀」"
+noback correct "「九k,n⠀」" "「九kn⠀」"
+noback correct "「欠n,o⠀」" "「欠no⠀」"
+noback correct "「斤h,m,l⠀」" "「斤hml⠀」"
+noback correct "「世p,t⠀」" "「世pt⠀」"
+noback correct "「才d,h⠀」" "「才dh⠀」"
+noback correct "「二m,M⠀」" "「二mM⠀」"
+noback correct "「丁m,n⠀」" "「丁mn⠀」"
+noback correct "「辛y,t,J⠀」" "「辛ytJ⠀」"
+noback correct "「文y,k⠀」" "「文yk⠀」"
+noback correct "「戶h,s⠀」" "「戶hs⠀」"
+noback correct "「刀s,h⠀」" "「刀sh⠀」"
+noback correct "「禾h,d⠀」" "「禾hd⠀」"
+noback correct "「夾k,o,o_z,z,j,o⠀」" "「夾koo_jo⠀」"
+noback correct "「牙m,v,d,h⠀」" "「牙mvdh⠀」"
+noback correct "「平m,f,j⠀」" "「平mfj⠀」"
+noback correct "「牛h,q⠀」" "「牛hq⠀」"
+noback correct "「冘l,b,U⠀」" "「冘lbU⠀」"
+noback correct "「少f,h⠀」" "「少fh⠀」"
+noback correct "「角n@z,b,g⠀」" "「角n@bg⠀」"
+#=liu here 原本是蝦米字根的定義修正
+
+#====字根名稱
+#noback correct "a,m,s,h】" "】"
+
+#ending by Crazy
+
+#start
+#==== zzh-tw---ncb_che.ctb: 台灣形義點字
+
+noback correct "\x877b" "蝻liJBJ " # 左：虫，右：南
+noback correct "\x8eee" "軮jjLBK " # 左：車，右：央
 noback correct "髖" "髖bbJTI "
 #https://chukaml.tripod.com/unicode/han/UF900.html
 #begin CJK Compatibility Ideographs (U+F900-U+FAFF)
-noback correct "z,z," ""
 noback correct "\xf900" "豈uMRT0 "
 noback correct "\xf901" "更mlwk0 "
 noback correct "\xf902" "車jwj0 "
@@ -589,6 +779,7 @@ letter \x3129 3456-1256
 # 感謝！
 # Normal text file length : 380,023    lines : 11,530 Ln : 18    Col : 1    Sel : 0 | 0 Windows (CR LF) UTF-8 INS
 
+#include d:/tmp.ctb 
 # include d:/nosp.ctb # 引入無注音字形表
 #include zz-novois.ctb # 引入去除注音點表
 
@@ -1338,7 +1529,7 @@ noback correct "姍" "姍vBT "
 noback correct "兵" "兵omC "
 noback correct "生" "生hqm "
 noback correct "來" "來doo "
-noback correct "夾" "夾koo "
+noback correct "夾" "夾Koo "
 noback correct "我" "我hqi "
 noback correct "𠄒" ">我HjH "
 noback correct "氏" "氏hvp "
@@ -2170,7 +2361,7 @@ noback correct "䃍" "䃍mrTPO "
 noback correct "䠔" "䠔rmTPO "
 noback correct "嚺" "嚺RyWo "
 noback correct "璩" "璩mgYPo "
-noback correct "據" "據qYPo "
+noback correct "據" "據qYPO "
 
 ## 看看與「方」有關細的字
 noback correct "方" "方yhs "
@@ -2294,7 +2485,7 @@ noback correct "斥" "斥hmy "
 noback correct "反" "反he "
 noback correct "汞" "汞ME2 "
 noback correct "乐" "乐hvD "
-noback correct "𥃭" "_盾jBU "
+noback correct "𥃭" "_盾jBU3 "
 noback correct "盾" "盾hjBU "
 noback correct "遁" "遁yHJU "
 noback correct "虒" "虒hYPU "
@@ -2328,7 +2519,7 @@ noback correct "聡" "聡sjCIP "
 noback correct "聦" "聦sjPKP "
 noback correct "聪" "聪sjCRP "
 noback correct "聰" "聰sjHWp "
-noback correct "囪" "囪hwkk "
+noback correct "囪" "囪h@wkk "
 noback correct "囱" "囱h@wNI " #say ?? 「口」的裡面是「夕」還是啥？
 noback correct "悤" "悤hwP2 "
 noback correct "璁" "璁mgHWP "
@@ -2583,7 +2774,7 @@ noback correct "头" "头yk2 "
 noback correct "买" "买nYK "
 noback correct "買" "買wlBUC "
 noback correct "卖" "卖jNYK "
-noback correct "賣" "賣gWLc "
+noback correct "賣" "賣gWLC "
 noback correct "读" "读ivJNK "
 noback correct "讀" "讀yrGWC "
 noback correct "匵" "匵sGWC "
@@ -2633,7 +2824,7 @@ noback correct "掂" "掂qIYR "
 noback correct "敁" "敁yrYE2 "
 noback correct "拈" "拈qYR "
 noback correct "遐" "遐yRSE "
-noback correct "夸" "夸kMMS "
+noback correct "夸" "夸Kmms "
 noback correct "誇" "誇yrKMS "
 noback correct "设" "设ivHNE "
 noback correct "設" "設yrHNE "
@@ -2642,7 +2833,7 @@ noback correct "谕" "谕ivOMN "
 noback correct "諭" "諭yrOMN "
 noback correct "详" "详ivTQ "
 noback correct "詳" "詳yrTQ "
-noback correct "志" "志gP "
+noback correct "志" "志gp "
 noback correct "誌" "誌yrGP "
 noback correct "䚽" "䚽yrHQU "
 noback correct "觇" "觇yrBHU "
@@ -3411,7 +3602,7 @@ noback correct "𧈧" "虽iLMI "
 noback correct "虽" "虽rLMI "
 noback correct "掠" "掠qYRF "
 noback correct "景" "景aYRF "
-noback correct "奢" "奢kJKA "
+noback correct "奢" "奢Kjka "
 noback correct "威" "威ihmV "
 noback correct "婬" "婬vBHG "
 noback correct "淫" "淫eBHG "
@@ -3747,7 +3938,7 @@ noback correct "觐" "觐tmBHU "
 noback correct "覲" "覲tmBUU "
 noback correct "鋧" "鋧cBUU "
 noback correct "現" "現mgBUU "
-noback correct "親" "親yDbuu "
+noback correct "親" "親YDbuu "
 noback correct "覡" "覡moBUU "
 noback correct "觋" "觋moBHU "
 noback correct "糕" "糕fdTGF "
@@ -4122,7 +4313,8 @@ noback correct "薁" "薁tHBK "
 noback correct "隩" "隩nlHBK "
 noback correct "礇" "礇mrHBK "
 ## 研究「肉」字旁的組合：辨別「⺼」與「月」
-noback correct "⺼" "月b0 "
+#noback correct "⺼" "月b0 "
+noback correct "⺼" "肉b0 "
 noback correct "䐘" "䐘bBME "
 noback correct "朑" "朑bPT "
 noback correct "朡" "朡bUCE "
@@ -4167,7 +4359,7 @@ noback correct "囟" "囟h@wk "
 noback correct "腦" "腦bVVW "
 ## 研究「可」「一橫」上面有東西，拆成『廿』（倒八兩點加一橫）的字形
 noback correct "可" "可mnR "
-noback correct "奇" "奇kMNR "
+noback correct "奇" "奇Kmnr "
 noback correct "竒" "竒ytNr "
 noback correct "嵜" "嵜uYTR "
 
@@ -4236,7 +4428,8 @@ noback correct "諑" "諑yrMSO "
 noback correct "搴" "搴JTCq "
 noback correct "傻" "傻oHCe "
 noback correct "𠒆" "~傻hwHU#c " #hlp 景字號代表修改尾碼成為其後那個字元，但輸入成字時不必打該字元
-noback correct "𡕩" "_傻hche "
+noback correct "夓" "夓hche "
+noback correct "𡕩" "_傻hche2 "
 noback correct "獗" "獗khMTO "
 noback correct "蠍" "蠍liAVO "
 noback correct "躂" "躂rmYGQ "
@@ -4307,7 +4500,7 @@ noback correct "犛" "犛JKMhq "
 noback correct "髦" "髦shHQU "
 noback correct "䯳" "䯳shCI "
 noback correct "髭" "髭shYMP "
-noback correct "危" "危NmSU "
+noback correct "危" "危nmSU "
 noback correct "殫" "殫mnRRJ "
 noback correct "狾" "狾khQHL "
 noback correct "旄" "旄ysOHU "
@@ -4565,8 +4758,8 @@ noback correct "卻" "卻crSL "
 noback correct "𡒉" "_臧isG "
 noback correct "震" "震mbMMV "
 noback correct "郅" "郅mgNL "
-noback correct "致" "致mgOK "
-noback correct "到" "到mgLN "
+noback correct "致" "致MGok "
+noback correct "到" "到MGln "
 noback correct "栗" "栗mwD "
 noback correct "埶" "埶ggKNI "
 noback correct "此" "此ymP "
@@ -4677,6 +4870,7 @@ noback correct "嵇" "嵇hdIUu "
 noback correct "𤲶"	"⠉⠻⠂wsWKS "
 
 #====body 字身取頭二尾碼
+noback correct "揠" "揠qSAV "
 noback correct "粃" "粃fdPP "
 noback correct "秕" "秕hdPP "
 noback correct "跺" "跺rmHND "
@@ -5218,7 +5412,8 @@ noback correct "鬳" "鬳ypMRB "
 noback correct "甋" "甋ybMVN "
 noback correct "甗" "甗ybMVN2 "
 noback correct "甓" "甓sjMVN "
-noback correct "瓴" "瓴oiMVN "
+noback correct "皊" "皊haOII⠀"
+noback correct "瓴" "瓴OImvn "
 noback correct "甑" "甑caMVN "
 noback correct "箄" "箄hHWJ "
 noback correct "墯" "墯pbG "
@@ -5260,9 +5455,9 @@ noback correct "臾" "臾hxO "
 noback correct "㔱" "㔱sHXO "
 noback correct "庾" "庾iHXO "
 noback correct "斞" "斞HOyj "
-noback correct "嶙" "嶙uFDq "
+noback correct "嶙" "嶙uFDQ "
 noback correct "備" "備oThB "
-noback correct "藉" "藉tQDa "
+noback correct "藉" "藉tQDA "
 noback correct "𠦝" "_幹jaj "
 noback correct "龺" "龺jAJ0 "
 noback correct "𫢉" "_幹oMJ0 "
@@ -5341,7 +5536,7 @@ noback correct "幾" "幾Vihi "
 noback correct "琐" "琐mgFBO "
 noback correct "瑣" "瑣mgFbc "
 noback correct "帶" "帶kpBlb "
-noback correct "雖" "雖rIog "
+noback correct "雖" "雖riOG "
 noback correct "屬" "屬sEwi "
 noback correct "殇" "殇mnOnh "
 noback correct "殤" "殤mnOah "
@@ -5398,6 +5593,141 @@ noback correct "窉" "窉jcMOB "
 noback correct "埌" "埌gIAV "
 noback correct "圹" "圹gi3 "
 noback correct "壙" "壙gITC "
+
+#====dino 趙婉媃新增的字形
+noback correct "噶" "噶rTAV⠀"
+noback correct "揰" "揰qHJG⠀"
+noback correct "銃" "銃cYIU⠀"
+noback correct "軙" "軙JJye⠀"
+noback correct "敶" "敶NLDWk⠀"
+noback correct "逖" "逖yKHF⠀"
+noback correct "曞" "曞aMTB⠀"
+noback correct "戄" "戄pBUE⠀"
+noback correct "勍" "勍yfKS⠀"
+noback correct "憣" "憣pHDW⠀"
+noback correct "禫" "禫ifMWj⠀"
+noback correct "瞫" "瞫buMWj⠀"
+noback correct "驔" "驔sfMWj⠀"
+noback correct "簟" "簟hMWj⠀"
+noback correct "燂" "燂fMWj⠀"
+noback correct "橝" "橝dMWj⠀"
+noback correct "鐔" "鐔cMWj⠀"
+noback correct "䐺" "䐺bMWj⠀"
+noback correct "曋" "曋aMWj⠀"
+noback correct "㜤" "㜤vMWj⠀"
+noback correct "嘾" "嘾wMWj⠀"
+noback correct "憛" "憛pMWj⠀"
+noback correct "戤" "戤ntI⠀"
+noback correct "祆" "祆ifMK⠀"
+noback correct "謺" "謺giYMR⠀"
+noback correct "謶" "謶yrITF⠀"
+noback correct "謵" "謵yrSMA⠀"
+noback correct "謰" "謰yrYJJ⠀"
+noback correct "贙" "贙YUbuc⠀"
+noback correct "腒" "腒bSJR⠀"
+noback correct "甝" "甝yuTM⠀"
+noback correct "凗" "凗imUOG⠀"
+noback correct "隃" "隃nlOMN⠀"
+noback correct "昞" "昞aMOB2⠀"
+noback correct "敹" "敹ydOK2⠀"
+noback correct "觫" "觫nbDL⠀"
+noback correct "梋" "梋dRB⠀"
+noback correct "揖" "揖qRSJ⠀"
+noback correct "氡" "氡onHEY⠀"
+noback correct "氝" "氝onOB⠀"
+noback correct "忯" "忯pHVP⠀"
+noback correct "氕" "氕onL⠀"
+noback correct "饶" "饶nvJPU⠀"
+noback correct "唗" "唗rGYO"
+noback correct "蜋" "蜋liIAV⠀"
+noback correct "屙" "屙sNLR⠀"
+noback correct "醧" "醧mwSRR⠀"
+noback correct "慪" "慪pSRR⠀"
+noback correct "漚" "漚eSRR⠀"
+noback correct "圩" "圩gMD⠀"
+noback correct "閜" "閜anMNR⠀"
+noback correct "幄" "幄lbSMG⠀"
+noback correct "裎" "裎lRHG " # 左：衤，右：呈
+
+#====new
+noback correct "臲" "臲HDnmu⠀"
+noback correct "饓" "饓oiFBD⠀"
+noback correct "撝" "撝qIKF⠀"
+noback correct "惴" "惴pUMB⠀"
+noback correct "廙" "廙iWTC⠀"
+noback correct "閫" "閫anWD⠀"
+
+noback correct "鵖" "鵖hpHAF "
+noback correct "鴔" "鴔HOhaf "
+noback correct "鴩" "鴩HOhaf2 " # 晚揉！請加這個字，謝謝：
+noback correct "掭" "掭qHKP "
+noback correct "\x7545" "畅llNSH " # 申 + 𠃓
+noback correct "\x9A84" "骄nmHKL " # 马 + 乔
+noback correct "\x7792" "瞒buTMB " # 目 + 𬜯
+noback correct "\x7EA4" "纤vmHJ " # 纟 + 千
+noback correct "\x607B" "恻pBON " # 忄 + 则
+noback correct "\x90E2" "郢rgNL " # 呈 + 阝
+noback correct "\x5CAD" "岭uOII " # 山 + 令
+noback correct "\x7967" "祧ifLMO " # 礻 + 兆
+noback correct "\x9505" "锅cROB " # 钅 + 呙
+noback correct "\x8361" "荡tENH " # 艹 + 汤
+noback correct "\x6CAA" "沪eIS " # 氵 + 户
+noback correct  "\x51EF" "凯uuHN " # 岂 + 几
+noback correct "\x9A81" "骁nmJPU "
+noback correct "\x9171" "酱lnmcw " # 丬夕酉（不知道怎麼區分，所以全用小寫）
+noback correct "\x9971" "饱nvPRU " # 饣 + 包
+noback correct "\x9E37" "鸷qiHSM " # 执 + 鸟
+noback correct "\x97EC" "韬qsBHX " # 韦 + 舀
+noback correct "\x60AC" "悬biP " # 县 + 心
+noback correct "\x89C5" "觅bBHU " # 爫 + 见
+noback correct "\x593A" "夺kDI "
+noback correct "\x5760" "坠noG3 "
+noback correct "\x803B" "耻sjYLM " # 耳 + 止
+noback correct "\x6485" "撅qMTO "
+noback correct "\x8E8B" "躋rmYX "
+noback correct "\x7F24" "缤vmJOC "
+noback correct "\x562D" "嘭rGTH " #date 08/25/25
+noback correct "鄾" "鄾meNL "
+noback correct "𡧟" "_關jBU "
+noback correct "𡹹" "_湖jbU2 "
+noback correct "𡿺" "_腦vvH@WK "
+noback correct "傩" "傩oEOG " # 亻 + 难
+noback correct "捣" "捣qHSU " # 扌 + 岛
+noback correct "浆" "浆lne " #丬 夕水 noback correct "篱" "篱hYUB " # 𥫗 + 离
+noback correct "疗" "疗kNN " # 疒 + 了
+noback correct "酣" "酣mwTM " # 酉 + 甘
+noback correct "畅" "畅llNSH " # 申 + 𠃓
+noback correct "骄" "骄nmHKL " # 马 + 乔
+noback correct "瞒" "瞒buTMB " # 目 + 𬜯
+noback correct "纤" "纤vmHJ " # 纟 + 千
+noback correct "郢" "郢rgNL " # 呈 + 阝
+noback correct "岭" "岭uOII " # 山 + 令
+noback correct "祧" "祧ifLMO " # 礻 + 兆
+noback correct "锅" "锅cROB " # 钅 + 呙
+noback correct "荡" "荡tENH " # 艹 + 汤
+noback correct "沪" "沪eIS " # 氵 + 户
+noback correct  "凯" "凯uuHN " # 岂 + 几
+noback correct "魍" "魍hiBTV "
+noback correct "魎" "魎hiMLB "
+noback correct "炡" "炡fMYM "
+noback correct "茬" "茬tKLG "
+noback correct "咔" "咔rYMY "
+noback correct "咣" "咣rFMU "
+noback correct "叀" "叀jwi "
+noback correct "捭" "捭qHWJ " 
+noback correct "踉" "踉rmIAV "
+noback correct "辗" "辗kqSTV "
+noback correct "栀" "栀dHMU2 "
+noback correct "熨" "熨siF "
+noback correct "攥" "攥qHBF "
+noback correct "呸" "呸rMFM "
+noback correct "炷" "炷fYG "
+noback correct "爷" "爷cksl "
+noback correct "峫" "峫uMHL "
+noback correct "蓶" "蓶tROG "
+noback correct "镁" "镁cTGK2 " # 鎂簡體字
+noback correct "喏" "喏rTKR "
+#====dino ending
 
 #====no
 # 妁螲薬榦眄睇矍眙榦賡鶼褐
@@ -5763,6 +6093,10 @@ noback correct "旘" "旘YSyIa "
 #noback correct "【倒八兩點下面接部首豕⠀t,p,h,o】" "【倒八兩點下面接部首豕⠀】"
 
 #====waiting 待整理
+noback correct "躋" "躋rmYX "
+noback correct "隮" "隮nlYX "
+noback correct "跻" "跻rmYKL "
+noback correct "䠁" "䠁rmIIM "
 noback correct "畛" "畛wOHH "
 noback correct "寑" "寑jOSE "
 noback correct "虻" "虻liYV "
@@ -6239,7 +6573,7 @@ noback correct "蒙" "蒙tBMO "
 noback correct "\x77c7" "矇buTBO "
 noback correct "\x779e" "瞞buTLB "
 noback correct "\x66c4" "曄aTMJ "
-noback correct "\x6f6d" "潭eMWJ "
+noback correct "潭" "潭eMWj "
 noback correct "\x686f" "桯dRHG "
 noback correct "\x7ac4" "竄jcHXV "
 noback correct "\x68c9" "棉dHAB "
@@ -6682,7 +7016,7 @@ noback correct "\x6511" "攑qHCQ "
 noback correct "\x9ad1" "髑bbWLI "
 noback correct "\x9ab7" "骷bbJR "
 noback correct "\x8517" "蔗tITF "
-noback correct "\x7b77" "筷hPKD "
+noback correct "\x7b77" "筷hPDK "
 noback correct "\x3b30" "㬰LWo "
 noback correct "\x8438" "萸tHXo "
 noback correct "\x8331" "茱tHJD "
@@ -6960,7 +7294,7 @@ noback correct "\x8c41" "豁jrCOR "
 noback correct "\x56db" "四wc "
 noback correct "\x6d1f" "洟eKN "
 noback correct "\x6c3f" "氿eKN2 "
-noback correct "\x665d" "晝lgAm "
+noback correct "晝" "晝lgaM "
 noback correct "\x6b82" "殂mnBM "
 noback correct "\x674d" "杍dND2 "
 noback correct "\x64a4" "撤qYBk "
@@ -7251,7 +7585,7 @@ noback correct "\x5f3a" "强nRLI "
 noback correct "\x7b6e" "筮hMOO "
 noback correct "\x566c" "噬rHMO "
 noback correct "\x51c6" "准imOG "
-noback correct "\x6905" "椅dMKR "
+noback correct "椅" "椅dKMR "
 noback correct "\x3f81" "㾁kID "
 noback correct "\x5106" "儆oTRK "
 noback correct "\x4f8d" "侍oGDI "
@@ -7303,7 +7637,7 @@ noback correct "丘" "丘_om "
 noback correct "\x90b1" "邱omNL "
 noback correct "\x5198" "冘lbU "
 noback correct "\x6062" "恢pKF "
-noback correct "\x6390" "掐qnhX "
+noback correct "掐" "掐qNHX "
 noback correct "\x851a" "蔚tSFI "
 noback correct "\x8bbd" "讽ivHNK "
 noback correct "\x8af7" "諷yrHNI "
@@ -7804,7 +8138,6 @@ noback correct "\x557b" "啻ybR2 "
 noback correct "\x5eb6" "庶itf "
 noback correct "\x906e" "遮yITF "
 noback correct "\x853d" "蔽tFBK "
-noback correct "\x5222" "刢oiLN "
 noback correct "\x6e16" "渖eJLL "
 noback correct "\x700b" "瀋eJHW "
 noback correct "\x6c88" "沈eLBU "
@@ -7836,7 +8169,7 @@ noback correct "\x6fe0" "濠eYRO "
 noback correct "\x82a2" "芢tOMM "
 noback correct "\x928b" "銋cOHG "
 noback correct "\x7578" "畸wKMR "
-noback correct "\x4e7f" "乿bfu "
+noback correct "乿" "乿bFu "
 noback correct "\x7328" "猨khBME "
 noback correct "\x876f" "蝯liBME "
 noback correct "\x733f" "猿khGRV "
@@ -8238,7 +8571,7 @@ noback correct "\x75a2" "疢kf2 "
 noback correct "\x62fb" "拻qkf2 "
 noback correct "\x523d" "刽oiLN2 "
 noback correct "\x528a" "劊oaLN "
-noback correct "\x90bb" "邻oiNL "
+noback correct "邻" "邻OInl "
 noback correct "\x6f29" "漩eYSO "
 noback correct "\x6da1" "涡eROB "
 noback correct "\x6e26" "渦eBBR "
@@ -9329,7 +9662,7 @@ noback correct "\x6efe" "滾eYCV "
 noback correct "\x8b59" "譙yrOGF "
 noback correct "\x7f6a" "罪wlLMY "
 noback correct "\x61be" "憾pIRP "
-noback correct "\x7832" "砲prPRU "
+noback correct "砲" "砲mrPRU "
 noback correct "\x4e34" "临lloa "
 noback correct "\x81e8" "臨slOrr "
 noback correct "\x51f7" "凷ug "
@@ -9572,7 +9905,8 @@ noback correct "\x72be" "犾khIK2 "
 noback correct "\x7623" "瘣kHI "
 noback correct "\x85f1" "藱tKHI "
 noback correct "\x5439" "吹rNO "
-noback correct "\x3e1a" "㸚kkKK "
+noback correct "㸚" "㸚kkKK2 "
+noback correct "塽" "塽gKKK2⠀"
 noback correct "\x723d" "爽kkkk "
 noback correct "\x5bc4" "寄jKMR "
 noback correct "\x61f8" "懸bfP "
@@ -9590,7 +9924,7 @@ noback correct "\x62db" "招qSHR "
 noback correct "\x9669" "险nlOMM "
 noback correct "\x96aa" "險nlOMO "
 noback correct "\x5708" "圈wFQU "
-noback correct "\x5957" "套kSMI "
+noback correct "套" "套Ksmi "
 noback correct "\x68e5" "棥dKKd "
 noback correct "\x6c60" "池ePD "
 noback correct "\x9eaa" "麪jnMLS "
@@ -9899,7 +10233,7 @@ noback correct "\x86d9" "蛙liGG "
 noback correct "\x652c" "攬qSWU "
 noback correct "\x589c" "墜noG "
 noback correct "\x5c4e" "屎sFD "
-noback correct "\x5954" "奔kJT "
+noback correct "奔" "奔Kjt "
 noback correct "\x5561" "啡rLMY "
 noback correct "\x6c6a" "汪eMG "
 noback correct "\x5919" "夙hnMNI "
@@ -10696,13 +11030,23 @@ noback correct "\x71d5" "燕tLPf "
 #noback correct "h1"$s"倉頡輸入法/輔助字形" "h1 倉頡輸入法/輔助字形 – 除了點字註解，還可開啟國字圖形連結摸構型敘述"
 #noback correct "h1"$s"倉頡輸入法/輔助字形" "h1 倉頡輸入法/輔助字形 { ,' 圖有點字註解，還可開啟國字圖形連結摸讀文字構型敘述o"
 
+#====jk 倉頡輸入法- 維基教科書，自由的教學讀本
+#https://zh.wikibooks.org/zh-tw/%E5%80%89%E9%A0%A1%E8%BC%B8%E5%85%A5%E6%B3%95
+
+#= 輔助字形：
+#https://zh.wikibooks.org/zh-tw/%E5%80%89%E9%A0%A1%E8%BC%B8%E5%85%A5%E6%B3%95/%E8%BC%94%E5%8A%A9%E5%AD%97%E5%BD%A2
 #=a: 倉頡字母：日
+noback correct "40px-Cjrm-a0.svg" ">（日光的「日a 」）"
+noback correct "40px-Cjrm-a1.svg" ">（子曰的「曰a 」）"
+noback correct "40px-Cjrm-a2.svg" "感冒的>（冒字投⠀a）"
+noback correct "40px-Cjrm-a3.svg" ";（橫擺的日 a）"
+
 #noback correct "gra"$s"Cjrm-a0.svg" "gra ;（日光的日）"
-noback correct "Cjrm-a0.svg" ">（日光的日⠀a）"
+#noback correct "Cjrm-a0.svg" ">（日光的日⠀a）"
 #noback correct "gra"$s"Cjrm-a1.svg" "gra ;（子曰的約）"
-noback correct "Cjrm-a1.svg" ">（子曰的約⠀b）"
+#noback correct "Cjrm-a1.svg" ">（子曰的約⠀b）"
 #noback correct "gra"$s"Cjrm-a2.svg" "gra ;（冒字投）"
-noback correct "Cjrm-a2.svg" ">（冒字投⠀a）"
+#noback correct "Cjrm-a2.svg" ">（冒字投⠀a）"
 #noback correct "gra"$s"明" "gra 日月明的「名」日月"
 #noback correct "h1"$s"File:Cjem-a0-1.svg" "h1 File:Cjem-a0-1.svg – 明天的「明」，日月，左邊（日光的「日」），右邊（月亮的「月」）。"
 #noback correct "gra"$s"早" "gra 早安的「早」日十"
@@ -10714,7 +11058,7 @@ noback correct "Cjrm-a2.svg" ">（冒字投⠀a）"
 #noback correct "gra"$s"冒" "gra 敢告的「冒」日月山"
 #noback correct "h1"$s"File:Cjem-a2-1.svg" "h1 File:Cjem-a2-1.svg – 感冒的「冒」，日月山，（冒字頭）下面〔目光的「目」〕。"
 #noback correct "gra"$s"Cjrm-a3.svg" "gra ;（橫擺的日）"
-noback correct "Cjrm-a3.svg" ">（橫擺的日⠀a）"
+#noback correct "Cjrm-a3.svg" ">（橫擺的日⠀a）"
 #noback correct "gra"$s"巴" "gra 尾巴的「巴」日山"
 #noback correct "h1"$s"File:Cjem-a3-1.svg" "h1 File:Cjem-a3-1.svg – 〔巴士的「巴」〕日山，（橫擺的日）左邊伸出（一豎右彎勾起）。"
 #noback correct "gra"$s"眉" "gra 眉毛的「眉」日竹月山"
@@ -10731,13 +11075,24 @@ noback correct "Cjrm-a3.svg" ">（橫擺的日⠀a）"
 #noback correct "gra"$s"File:Cjem-a3-5.svg" "gra File:Cjem-a3-5.svg – 〔部首豕少一橫〕『新竹竹人』，（一撇加彎勾）左邊有兩個（一撇），右邊是（撇捺人）。"
 
 #= b: 倉頡字母：月
-noback correct "gra"$s"Cjrm-b0.svg" "gra （月亮的「月」）"
-noback correct "gra"$s"Cjrm-b1.svg" "gra （月字框裡兩捺）"
-noback correct "gra"$s"Cjrm-b2.svg" "gra （月字框裡一撇一捺）"
-noback correct "gra"$s"Cjrm-b3.svg" "gra （月字框裡兩橫）"
-noback correct "gra"$s"Cjrm-b4.svg" "gra （月字框裡中間兩捺）"
-noback correct "gra"$s"Cjrm-b5.svg" "gra （月字框裡兩點）"
-noback correct "gra"$s"Cjrm-b6.svg" "gra （目字頂）"
+noback correct "40px-Cjrm-b0.svg" ">（月亮的「月b 」）"
+noback correct "40px-Cjrm-b1.svg" ">（月字框裡兩捺 b）"
+noback correct "40px-Cjrm-b2.svg" ">（月字框裡一撇一捺 b）"
+noback correct "40pxCjrm-b3.svg" ">（月字框裡兩橫 b）"
+noback correct "40px-Cjrm-b4.svg" ">（月字框裡中間兩捺 b）"
+noback correct "40px-CCjrm-b5.svg" ">（月字框裡兩點 b）"
+noback correct "40px-Cjrm-b3.svg" ">（月字框裡兩橫 b）"
+noback correct "40px-CCjrm-b6.svg" "目光的>（目字頂⠀b）"
+noback correct "40px-Cjrm-b5.svg" ">（月字框裡兩點 b）"
+noback correct "40px-Cjrm-b6.svg" "目光的>（目字頂 b）"
+
+#noback correct "gra"$s"Cjrm-b0.svg" "gra （月亮的「月」）"
+#noback correct "gra"$s"Cjrm-b1.svg" "gra （月字框裡兩捺）"
+#noback correct "gra"$s"Cjrm-b2.svg" "gra （月字框裡一撇一捺）"
+#noback correct "gra"$s"Cjrm-b3.svg" "gra （月字框裡兩橫）"
+#noback correct "gra"$s"Cjrm-b4.svg" "gra （月字框裡中間兩捺）"
+#noback correct "gra"$s"Cjrm-b5.svg" "gra （月字框裡兩點）"
+#noback correct "gra"$s"Cjrm-b6.svg" "gra （目字頂）"
 
 noback correct "gra"$s"朕" "gra 皇帝朕的「朕」月廿大"
 noback correct "h1"$s"File:Cjem-b1-1.svg" "h1 File:Cjem-b1-1.svg – 皇帝朕的「朕」，月廿大，（月亮的「月」）右邊（倒八接一橫）下（大小的「大」）。"
@@ -10756,10 +11111,15 @@ noback correct "gra"$s"助" "gra 幫助的「助」月一大尸"
 noback correct "h1"$s"File:Cjem-b6-2.svg" "h1 File:Cjem-b6-2.svg – 幫助的「助」，月一大尸，〔而且的「且」〕右邊〔力量的「力」〕。〔而且的「且」〕『月一』，（月字頂）家下面常常的（一橫）。"
 noback correct "gra"$s"File:Cjem-b6-2.svg" "gra File:Cjem-b6-2.svg – 〔力量的「力」〕『大尸』，（一橫一撇交叉）右邊連著（橫折勾）。"
 
-noback correct "gra"$s"Cjrm-b9.svg" "gra （月字框框）"
-noback correct "gra"$s"Cjrm-b7.svg" "gra （月字框）"
-noback correct "gra"$s"Cjrm-b10.svg" "gra （月字框框左上繳交差）"
-noback correct "gra"$s"Cjrm-b8.svg" "gra （注音「摸—ㄇ」形框框）"
+noback correct "40px-Cjrm-b9.svg" ">（月字框框 b）"
+noback correct "40px-Cjrm-b7.svg" ">（月字框 b）"
+noback correct "40px-Cjrm-b10.svg" ">（月字框框左上繳交差 b）"
+noback correct "40px-Cjrm-b8.svg" ">（注音「摸—ㄇ」形框框 b）"
+
+#noback correct "gra"$s"Cjrm-b9.svg" "gra （月字框框）"
+#noback correct "gra"$s"Cjrm-b7.svg" "gra （月字框）"
+#noback correct "gra"$s"Cjrm-b10.svg" "gra （月字框框左上繳交差）"
+#noback correct "gra"$s"Cjrm-b8.svg" "gra （注音「摸—ㄇ」形框框）"
 
 noback correct "gra"$s"用" "gra 使用的「用」月手"
 noback correct "h1"$s"File:Cjem-b9-1.svg" "h1 File:Cjem-b9-1.svg  – 使用的「用」，月手，（月字框）裡（一豎穿二橫）。"
@@ -10771,18 +11131,339 @@ noback correct "gra"$s"禺" "gra 番禺的「禺」田中月戈"
 noback correct "h1"$s"File:Cjem-b10-1.svg" "h1 File:Cjem-b10-1.svg – 番禺的「禺」，田中月戈，（田地的「田」）中間那（一豎）向下穿入（月字形框框）裡，再連著（一豎底部一橫上提尾端加一點）。"
 
 noback correct "gra"$s"奧" "gra 奧秘的「奧」竹月大"
-noback correct "h1"$s"File:Cjem-b8-2.svg" "h1 File:Cjem-b8-2.svg – 奧秘的「奧」，竹月大，短短的（一撇）連著（注音「摸」形框框），裡面〔＊部首釆的「釆」〕，底部用（大小的「大」）封起來。"
+noback correct "h1"$s"File:Cjem-b8-2.svg" "h1 File:Cjem-b8-2.svg – 奧秘的「奧」，竹月大，短短的（一撇）連著（注音「摸—ㄇ」形框框），裡面〔＊部首釆的「釆」〕，底部用（大小的「大」）封起來。"
 noback correct "gra"$s"File:Cjem-b8-2.svg" "gra File:Cjem-b8-2.svg – 字首為丿、冂與部首「釆」，自身是「大」。根據包含省略原則，「釆」取碼省略。"
 
 noback correct "gra"$s"皿" "gra 器皿的「皿」月廿"
-noback correct "h1"$s"File:Cjem-b8-1.svg" "h1 File:Cjem-b8-1.svg – 〔器皿的「皿」〕『月廿』，扁長的;;（注音「摸」）裡（兩豎底部連一橫）。"
+noback correct "h1"$s"File:Cjem-b8-1.svg" "h1 File:Cjem-b8-1.svg – 〔器皿的「皿」〕『月廿』，扁長的;;（注音「摸—ㄇ」）裡（兩豎底部連一橫）。"
 
-noback correct "gra"$s"Cjrm-b11.svg" "gra （注音扁「摸—ㄇ」形蓋子）"
+noback correct "40px-Cjrm-b11.svg" ">（注音扁「摸—ㄇ」形蓋子 b）"
+
+#noback correct "gra"$s"Cjrm-b11.svg" "gra （注音扁「摸—ㄇ」形蓋子）"
 
 noback correct "gra"$s"冠" "gra 冠軍的「冠」月一山戈"
-noback correct "h1"$s"File:Cjem-b11-1.svg" "h1 File:Cjem-b11-1.svg – 構型敘述：（注音扁「摸」形蓋子），下面元旦的「元」，在「元」的一豎右彎裡還有〔公寸的「寸」〕。"
+noback correct "h1"$s"File:Cjem-b11-1.svg" "h1 File:Cjem-b11-1.svg – 構型敘述：（注音扁「摸—ㄇ」形蓋子），下面元旦的「元」，在「元」的一豎右彎裡還有〔公寸的「寸」〕。"
 #noback correct "h1"$s"File:Cjem-b11-1.svg" "h1 File:Cjem-b11-1.svg – 冠軍的「冠」，月一山戈，（注音扁「摸」形蓋子），下面元旦的「元」，在「元」的一豎右彎裡面還有個〔公寸的「寸」〕。"
 noback correct "gra"$s"File:Cjem-b11-1.sv" "gra File:Cjem-b11-1.sv – 〔元旦的「元」〕『一一山』，〔公寸的「寸」〕『木戈』。"
+
+noback correct "40px-Cjrm-b19.svg" "咼斜的>（咼自投 b）"
+noback correct "40px-Cjrm-b20.svg" "咼斜的>（咼自投 b）"
+noback correct "40px-Cjrm-b12.svg" ">（斜擺的月 b）"
+noback correct "40px-Cjrm-b14.svg" ">（包字頭裡面兩點 b）"
+noback correct "40px-Cjrm-b23.svg" ">（包自投裡面兩橫 b）"
+noback correct "40px-Cjrm-b13.svg" ">（包字頭裡面兩點冰 b）"
+noback correct "40px-Cjrm-b15.svg" ">（兩撇中間兩個小點 b）"
+
+noback correct "40px-Cjrm-b16.svg" ">（爪字頭 b）（一撇下面三點 b）愛心的「愛bbPE 」字頂"
+noback correct "40px-Cjrm-b17.svg" ">（一撇下面三點 b）"
+
+#= c: 倉頡字母「金」
+noback correct "40px-Cjrm-c0.svg" ">（黃金的「金c 」）"
+noback correct "40px-Cjrm-c1.svg" ">（金字旁 c）"
+
+noback correct "40px-Cjrm-c2.svg" ">（倒八兩點 c）"
+noback correct "40px-Cjrm-c3.svg" ">（八字形兩點 c）"
+noback correct "40px-Cjrm-c4.svg" ">（左右兩點 c）大小的「小nc_f 」左右那兩點"
+noback correct "40px-Cjrm-c5.svg" ">（數字八 c）（高高的八字形 c）"
+
+noback correct "40px-Cjrm-c6.svg" ">（注音「兒—ㄦ 」 c）說明：「金c 」的輔助字形，若在字形中間，有時亦寫成「（八字形兩點 c）」，如：西mCW 、匹sc 、甚tmmV 。"
+noback correct "40px-Cjrm-c9.svg" ">（儿lu;hu_c c）"
+
+#= d: 倉頡字母「木」
+noback correct "40px-Cjrm-d0.svg" ">（木頭的「木d 」）"
+noback correct "40px-Cjrm-d1.svg" ">（橫豎交叉左一撇右一捺 d）（十字交叉左一撇右一捺 d）本來的本去掉一橫"
+noback correct "40px-Cjrm-d2.svg" ">（一點一橫下連小 d）"
+noback correct "40px-Cjrm-d7.svg" ">（十字木左一撇右一捺 d）"
+noback correct "40px-Cjrm-d3.svg" ">（木十字勾 d）"
+noback correct "40px-Cjrm-d4.svg" ">（一橫與豎勾交叉 d）（木十字勾 d）"
+
+noback correct "40px-Cjrm-d5.svg" ">（也字筆 d）也許的「也pd 」字的一二劃，十字交叉橫線右端內折：也pd 『心木』"
+noback correct "40px-Cjrm-d6.svg" ">（木十字橫折 d）（也字木 d）"
+
+#= e: 倉頡字母「水」
+noback correct "40px-Cjrm-e0.svg" ">（水果的「水e 」）"
+noback correct "40px-Cjrm-e1.svg" ">（號巷水 e）一豎左勾的左右是「水e 」的筆劃"
+
+noback correct "40px-Cjrm-e3.svg" ">（又一次的「又nk_e 」）「娶seV 『尸水女』金釵的「釵cEI 『金水戈』 "
+noback correct "40px-Cjrm-e4.svg" ">（又來了的「又nk_e 」）"
+noback correct "40px-Cjrm-e5.svg" ">（又到是的「又nk_e 」）"
+
+noback correct "40px-Cjrm-e2.svg" ">（三點水 e）"
+
+noback correct "40px-Cjrm-e7.svg" ">（好像水的形狀 e）"
+noback correct "40px-Cjrm-e6.svg" ">（一豎左右各兩點 e）"
+noback correct "40px-Cjrm-e8.svg" ">（類似水的字形 e）"
+
+noback correct "40px-Cjr5m-e1.svg" ">（一豎左右各有兩短橫 e）是五代倉頡新增的輔助字形"
+
+#= f: 倉頡字母「火」
+noback correct "40px-Cjrm-f0.svg" ">（火車的「火f 」）"
+noback correct "40px-Cjrm-f1.svg" ">（「火f 」字旁）"
+
+noback correct "40px-Cjrm-f2.svg" ">（橫排四點 f）"
+noback correct "40px-Cjrm-f3.svg" ">（橫排三點 f）"
+noback correct "40px-Cjrm-f5.svg" ">（八字中間一豎 f）（不之火 f）"
+noback correct "40px-Cjrm-f7.svg" ">（大小的「小nc_f 」）"
+
+noback correct "40px-Cjrm-f4.svg" ">（頭頂三點 f）"
+noback correct "40px-Cjrm-f6.svg" ">（倒八中間一豎 f）"
+
+noback correct "40px-Cjrm-f8.svg" ">（人字形尖頂下有一豎 f）"
+noback correct "40px-Cjrm-f9.svg" ">（像是小雨散 f）"
+noback correct "40px-Cjrm-f11.svg" "河川的>（川字形 f）豎線左邊有一協撇，右邊一束較短"
+
+#= g: 倉頡字母「土」
+noback correct "40px-Cjrm-g0.svg" ">（土地的「土g 」）"
+noback correct "40px-Cjrm-g1.svg" ">（「土g 」字旁）"
+
+noback correct "40px-Cjrm-g2.svg" ">（士兵的「士jm_g 」）"
+noback correct "40px-Cjrm-g3.svg" ">（士兵的「士jm_g 」字旁）"
+
+#= h: 倉頡字母「竹」
+noback correct "40px-Cjrm-h0.svg" ">（竹子的「竹h 」）"
+noback correct "40px-Cjrm-h1.svg" ">（竹字頭 h）"
+
+noback correct "40px-Cjrm-h2.svg" ">（斜撇 h）泛舟的「舟hb@yi 」左上角，舟『竹月卜戈』"
+noback correct "40px-Cjrm-h3.svg" ">（一撇 h）生存的「生hqm 」左上角的，生『竹手一』"
+noback correct "40px-Cjrm-h4.svg" ">（短短的協撇 h）「我hqi 」左上角那種，我『竹手戈』、告訴的「告hgR 」左上角的（一點）告『竹土口』"
+noback correct "40px-Cjrm-h5.svg" ">（短撇 h）自己的「自hBU 」左上角的，自『竹月山』"
+
+noback correct "40px-Cjrm-h6.svg" ">（短撇接一長撇 h）"
+
+#= i: 倉頡字母「戈」
+noback correct "40px-Cjrm-i0.svg" ">（干戈的「戈i 」）"
+
+noback correct "40px-Cjrm-i1.svg" ">（一點 i）一撇點"
+noback correct "40px-Cjrm-i4.svg" ">（斜點 i）點形，干戈的「戈i 」的最頂一筆"
+noback correct "40px-Cjrm-i2.svg" ">（廣字頭 i）"
+
+noback correct "40px-Cjrm-i3.svg" ">（注音厶 i）（一豎右挑加一點 i）台ir 『戈口』"
+
+#= j: 倉頡字母「十」
+noback correct "40px-Cjrm-j0.svg" ">（數字「十j 」）"
+noback correct "40px-Cjrm-j1.svg" ">（十字 j）書法上爲美化而輕微左撇者。"
+noback correct "40px-Cjrm-j3.svg" ">（十字交叉 j）"
+
+noback correct "40px-Cjrm-j2.svg" ">（寶蓋投 j）"
+
+#= k: 倉頡字母「大」
+noback correct "40px-Cjrm-k0.svg" ">（大小的「大k 」）"
+noback correct "40px-Cjrm-k1.svg" ">（大字形 k）"
+noback correct "40px-Cjrm-k11.svg" ">（一橫一撇交叉 橫線下面有一捺 k）"
+
+noback correct "40px-Cjrm-k2.svg" ">（一橫一撇交差 k）大字右邊去掉一捺"
+
+noback correct "40px-Cjrm-k4.svg" ">（大叉叉 k）（一撇一捺交叉 k）"
+noback correct "40px-Cjrm-k5.svg" ">（叉叉 k）"
+
+noback correct "40px-Cjrm-k3.svg" "生病的>（病字頭 k） （病字旁 k）"
+
+#= l: 倉頡字母「中」
+noback correct "40px-Cjrm-l0.svg" ">（中間的「中l 」）"
+
+noback correct "40px-Cjrm-l1.svg" ">（一豎 l）（豎線 l）"
+noback correct "40px-Cjrm-l2.svg" ">（豎撇 l）（醫術底部稍微傾斜 l）河川的「川lLL 」『中中中』第一畫 書法上爲美化而輕微左撇"
+
+noback correct "40px-Cjrm-l3.svg" ">（書字頂 l）讀書的「書lgA 」『中土日』，去掉下面的土語日 "
+noback correct "40px-Cjrm-l4.svg" ">（書字頂底部稍微傾斜 l）"
+noback correct "40px-Cjrm-l5.svg" "夫妻的>（妻字中間 l）讀書的（書字頂底部不突 l）"
+
+noback correct "40px-Cjrm-l6.svg" "衣服的>（衣字旁 l）"
+
+#= m: 倉頡字母「一」
+noback correct "40px-Cjrm-m0.svg" ">（數字「一m 」）（橫線 l）（一橫 l）"
+
+noback correct "40px-Cjrm-m1.svg" ">（稍微傾斜的一橫 m）"
+noback correct "40px-Cjrm-m6.svg" ">（看不懂的橫線筆劃 m） 怎麼好像是人字旁，但是上面的斜撇很常，豎線很段"
+
+noback correct "40px-Cjrm-m2.svg" ">（一橫左端接一撇 m）（注音喝—ㄏ m）"
+
+noback correct "40px-Cjrm-m3.svg" ">（一橫伸出一長撇 m）（歪腳注音西—ㄒ m）（一橫中間衣鞋撇 m）石頭的「石mr 」去掉下面的口 "
+
+noback correct "40px-Cjrm-m4.svg" ">（勞工的「工mlm_m ）"
+noback correct "40px-Cjrm-m5.svg" ">（工人的「工mlm_m 」）"
+
+#= n: 倉頡字母「弓」
+noback correct "40px-Cjrm-n0.svg" ">（弓箭的「弓n 」）"
+
+noback correct "40px-Cjrm-n1.svg" ">（術勾 n）（醫術左溝  n）豎「鉤」形"
+
+noback correct "40px-Cjrm-n2.svg" ">（一橫右端內勾 n）"
+noback correct "40px-Cjrm-n3.svg" ">（一橫內折 n）（橫撇 n）（衡折彎 n）又倒是的「又nknk_e 」『弓大』的第一劃，今天的「今oiN 」『人戈弓』的一點下方結構"
+noback correct "40px-Cjrm-n12.svg" ">（橫撇 n）「衡折」大約四十五度角 "
+noback correct "40px-Cjrm-n11.svg" ">（衡折 n）九十度 互相的「互mVNM 」『一女弓一』第三化"
+
+noback correct "40px-Cjrm-n4.svg" ">（小帽子 n）（角字頭 n）你我他的「你oNF 」『人弓火』右上方結構"
+noback correct "40px-Cjrm-n5.svg" ">（腳字頭 n）夕陽的「夕@ni 」『弓戈』那種框框"
+
+noback correct "40px-Cjrm-n7.svg" ">（甲乙的「乙nu_n 」）"
+noback correct "40px-Cjrm-n8.svg" ">（橫折彎勾 n）數字「九kn 」『大弓』一橫雨衣撇交差的右半"
+noback correct "40px-Cjrm-n9.svg" ">（橫斜溝 n）數字「九kn 」『大弓』橫線雨鞋撇交差的右邊那種字根"
+noback correct "40px-Cjrm-n10.svg" ">（橫摺勾 n）訊息的「訊yrNJ 」字邊的「卂nj 」『弓十』的地一筆"
+
+#= o: 倉頡字母「人」
+noback correct "40px-Cjrm-o0.svg" ">（人類的「人o 」）"
+noback correct "40px-Cjrm-o2.svg" ">（進入的「入oh_o 」）"
+noback correct "40px-Cjrm-o3.svg" ">（人字形尖頂 o）"
+noback correct "40px-Cjrm-o4.svg" "進入的>（入字形尖頂 o）"
+noback correct "40px-Cjrm-o5.svg" ">（人字底 o）"
+
+noback correct "40px-Cjrm-o6.svg" ">（握人旁 o）"
+
+noback correct "40px-Cjrm-o7.svg" ">（人字旁 o）"
+noback correct "40px-Cjrm-o8.svg" ">（丘字頭 o）丘_om 邱omNL 岳omU 兵omC  上面那忠框框結構 "
+
+noback correct "40px-Cjrm-o9.svg" ">（撇捺連筆 o）大象的「象napo 」『弓日心人』末尾的結構"
+noback correct "40px-Cjrm-o10.svg" ">（開口向右的人字形 o）（橫躺的人 o）不守「豕msho 」的右邊 "
+
+noback correct "40px-Cjrm-o11.svg" ">（一捺 o）"
+noback correct "40px-Cjrm-o11.svg" ">（一捺 o）"
+noback correct "40px-Cjrm-o12.svg" ">（一捺 o）尺so 咫soR 夫qo 規qobuu 失hQO 鴩HOhaf "
+noback correct "40px-Cjrm-o13.svg" ">（一短橫一長捺 o）"
+noback correct "40px-Cjrm-o14.svg" ">（壓扁扁的人字形 o）"
+
+#= p: 倉頡字母「心」
+noback correct "40px-Cjrm-p0.svg" ">（心臟的「心p 」）"
+
+noback correct "40px-Cjrm-p1.svg" ">（樹心旁 p）（立心旁 p）一豎左右各一點"
+
+noback correct "40px-Cjrm-p2.svg" ">（一豎左一點右兩點 p）"
+noback correct "40px-Cjrm-p3.svg" ">（大小的小右邊多一點 p）一豎底部左勾、左一點右邊兩點 "
+#???word 隳 這個字不知如何取碼
+
+noback correct "40px-Cjrm-p4.svg" ">（北方的北右半 p）"
+noback correct "40px-Cjrm-p5.svg" ">（比賽的比右半 p）"
+noback correct "40px-Cjrm-p6.svg" ">（化學的化右半 p）"
+noback correct "40px-Cjrm-p7.svg" ">（花瓣的花右下方 p） "
+noback correct "40px-Cjrm-p8.svg" ">（變化的化右邊 p）"
+noback correct "40px-Cjrm-p9.svg" ">（類似匕首的匕 p）"
+
+noback correct "40px-Cjrm-p10.svg" ">（一豎右彎與一橫相交 p）（類似數字七 p）也許的「也pd 」『心木』左變"
+noback correct "40px-Cjrm-p11.svg" ">（數字「七ju_p 」） "
+noback correct "40px-Cjrm-p12.svg" ">（屯字頭 p）草屯的「屯pu 」『心山』一橫與一豎右彎相交"
+
+noback correct "40px-Cjrm-p13.svg" ">（一橫與斜勾相交 p）"
+noback correct "40px-Cjrm-p14.svg" ">（斜勾雨衣撇交叉 p）你我他的「我hqi 」右邊去掉右上方的一點 "
+
+noback correct "40px-Cjrm-p15.svg" ">（包字頭 p）"
+noback correct "40px-Cjrm-p17.svg" ">（注音玻—ㄅ p）"
+noback correct "40px-Cjrm-p16.svg" ">（灣勾 p）（大象的尾巴 p）"
+
+#= q: 倉頡字母「手」
+noback correct "40px-Cjrm-q0.svg" ">（牽手的「手q 」）"
+
+noback correct "40px-Cjrm-q1.svg" ">（提手旁 q）"
+
+noback correct "40px-Cjrm-q2.svg" ">（兩橫一豎的底部左勾 q）「我hqi 」『竹手戈』的左半去掉一點"
+noback correct "40px-Cjrm-q3.svg" ">（醫術穿二恆 q）（兩橫一豎 p）（牛少點 p）「牛hq 」『竹手』"
+noback correct "40px-Cjrm-q4.svg" ">（兩橫一豎 q）「生hqm 」『竹手一』去掉左上角的一點與下面那恆"
+noback correct "40px-Cjrm-q9.svg" ">（一豎穿二橫 q）"
+
+noback correct "40px-Cjrm-q5.svg" ">（兩橫一撇相交 q）"
+noback correct "40px-Cjrm-q6.svg" ">（兩橫一撇交叉 p）"
+
+noback correct "40px-Cjrm-q7.svg" ">（變形牛 q）缺口向右的扁注音「佛—ㄈ 」與醫術相交"
+noback correct "40px-Cjrm-q8.svg" ">（類變形牛 q）"
+
+#= r: 倉頡字母「口」
+noback correct "40px-Cjrm-r0.svg" ">（出口的「口r 」）「口r 」的基本字形，四邊形內不含任何字形。如：品rrr 、器rrIKr 、高yr@br 。 - "
+
+#= s: 倉頡字母「尸」
+noback correct "40px-Cjrm-s0.svg" ">（尸位素餐的「尸s 」）"
+noback correct "40px-Cjrm-s1.svg" ">（一豎右邊連著二短橫 s）是五代倉頡新增的輔助字形"
+
+noback correct "40px-Cjrm-s2.svg" ">（開口向左的注音佛—ㄈ s）"
+
+noback correct "40px-Cjrm-s3.svg" ">（擲筊衡折勾 s）（橫折勾 s）司機的「司smr 」『尸一口』第一劃、成功的「成ihS 」『戈竹尸』最後一劃"
+#noback correct "40px-Cjrm-s4.svg" ">（斜角衡折勾 s）刀子的「刀sh 」『尸竹』第一劃 方向的「方yhs 」『卜竹尸』第三劃"
+noback correct "20px-Cjrm-s4.svg" ">（斜角衡折勾 s）刀子的「刀sh 」『尸竹』第一劃 方向的「方yhs 」『卜竹尸』第三劃"
+noback correct "40px-Cjrm-s5.svg" ">（彎勾 s）不守豕的「豕msho 」『一尸竹人』第二劃、不守豸的「豸bshh 」『月尸竹竹』"
+noback correct "40px-Cjrm-s6.svg" ">（開口向右的注音佛—ㄈ s）"
+noback correct "40px-Cjrm-s7.svg" ">（開口向右、上面那橫左端向左禿出框線的注音佛—ㄈ s）"
+noback correct "40px-Cjrm-s8.svg" ">（開口向右、下面那橫左端向左禿出框線的注音佛—ㄈ s）"
+
+noback correct "40px-Cjrm-s9.svg" ">（一橫一豎右邊連著兩短橫 s）長短的「長smv 」『尸一女』中間一橫之上的那種結構 "
+noback correct "40px-Cjrm-s10.svg" "長短的>（長字頂 s）"
+
+noback correct "40px-Cjrm-s1.svg" ">（一豎右邊連著二短橫）是五代倉頡新增的輔助字形"
+
+#= t: 倉頡字母「廿」
+noback correct "40px-Cjrm-t0.svg" ">（二時為廿的「廿t 」）"
+
+noback correct "40px-Cjrm-t1.svg" "總共的>（共字頭 t）草字頭下面加一橫『廿金』"
+noback correct "40px-Cjrm-t2.svg" ">（其字框 t）日其的「其tmmC 」『廿一一金』"
+
+noback correct "40px-Cjrm-t3.svg" ">（草字頭 t）變形，一橫中間常常得兩條樹線相交"
+noback correct "40px-Cjrm-t4.svg" ">（曲字頭 t）歌曲的「曲tw2 」『廿田2』"
+noback correct "40px-Cjrm-t5.svg" ">（部首廾的「廾jj_t 」）（草字頭  t）"
+noback correct "40px-Cjrm-t6.svg" ">（一橫穿兩豎 t）"
+noback correct "40px-Cjrm-t7.svg" ">（雚字頭 t）哶，像草字頭變形的雚『廿口口土』"
+noback correct "40px-Cjrm-t8.svg" ">（卅自左邊 t）三十為卅的「卅tj 」『廿十』"
+noback correct "40px-Cjrm-t9.svg" ">（卉字底 t）花卉的「卉jt 」『十廿』 "
+
+noback correct "40px-Cjrm-t10.svg" ">（四豎二彎二直 t）對聯的（聯字右下 t）「聯sjVIt 」『尸十女戈廿』"
+noback correct "40px-Cjrm-t11.svg" ">（四豎二彎二直 t）虛假的「虛ypTm 」虎字頭與一橫中間的那種「虛ypTm 『卜心廿一』」"
+
+noback correct "40px-Cjrm-t12.svg" ">（兩豎底部與一橫垂直相交 t）並且的（並字底 t）「並tTc 『廿廿金』」"
+noback correct "40px-Cjrm-t15.svg" ">（兩條豎線與一條橫線垂直 t）（兩豎底部一橫 t）並且的『並tTc 廿廿金』、器皿的『皿bt 月廿』，（兩豎底部一橫垂直 t）"
+
+noback correct "40px-Cjrm-t13.svg" ">（倒八兩點底下一橫 t）站立的（立字底 t）「立yt 『卜廿』」、前進的（前字頭 t）『廿月中弓』、並且的（並字頭 tt）『廿廿金』"
+noback correct "40px-Cjrm-t16.svg" ">（倒八兩點下面一橫 t）豆子的（豆字底 t）『一口廿』，（倒八兩點底下一橫 t）"
+
+#= u: 倉頡字母「山」
+noback correct "40px-Cjrm-u0.svg" ">（爬山的「山u 」）"
+
+noback correct "40px-Cjrm-u1.svg" "注音>（「淤—ㄩ」自行盆子 u）目光的「目bu 」『月山』底部、自己的「自hBU 」『竹月山』底部的注音（「淤—ㄩ」自行 u）、部首缶的「缶ojU 」『人十山』底部的注音（「淤—ㄩ」字形 u）--不知（注音「淤—ㄩ」型框框 t）是否可以拆這個"
+
+noback correct "40px-Cjrm-u2.svg" ">（一豎右彎勾起 u）（豎彎鉤起 u）的乚lu2u ，注音「⠱⠂lu;hu_c  」『中山』"
+noback correct "40px-Cjrm-u5.svg" ">（一豎右挑 u）改變的「改suOK 」『尸山人大』"
+
+noback correct "40px-Cjrm-u3.svg" ">（山下面拖一豎 u）"
+noback correct "40px-Cjrm-u4.svg" ">（一豎右彎勾起 u）（豎彎鉤起 u）的「乚lu2u 」，注音「⠱⠂lu;hu_c 」『中山』"
+
+#= v: 倉頡字母「女」
+noback correct "40px-Cjrm-v0.svg" ">（女生的「女v 」）"
+noback correct "40px-Cjrm-v1.svg" ">（女字旁 v）"
+
+noback correct "40px-Cjrm-v2.svg" ">（撇點 v）（注音「漆—ㄑ」 v）女生的女第一劃"
+noback correct "40px-Cjrm-v3.svg" ">（撇橫 v）蜜字旁的第一筆畫：紅vfM 『女火一』"
+noback correct "40px-Cjrm-v4.svg" ">（撇橫 v）互相的「互mVNM 『一女弓一』」第二筆畫"
+
+noback correct "40px-Cjrm-v5.svg" ">（一豎右彎 v）"
+noback correct "40px-Cjrm-v6.svg" ">（有幅度的一豎右彎 v）"
+
+noback correct "40px-Cjrm-v7.svg" ">（一豎右提 v）（豎提 v）"
+noback correct "40px-Cjrm-v8.svg" ">（一豎右勾 v）（一豎底部右挑 v）"
+
+noback correct "40px-Cjrm-v9.svg" ">（右斜勾 v）鼠hxVYV 鼬hvLW 巤vvWKV 獵khVVV 臘bVVV 邋yVVv2 "
+
+noback correct "40px-Cjrm-v10.svg" ">（一豎右挑、一撇一捺 v）"
+
+#= w: 倉頡字母「田」
+noback correct "40px-Cjrm-w0.svg" ">（田地的「田w 」）"
+
+noback correct "40px-Cjrm-w1.svg" ">（不守囗 w）（大大的口口 w）說明：讀「圍」，是「田」的輔助字形。撇除「日」形，四邊形內有任何筆畫皆屬之。如：困wD2、罟wlJR 、西mCW、衰ywmv 、毌wj2 "
+noback correct "40px-Cjrm-w2.svg" ">（口的裡面 w）"
+
+noback correct "40px-Cjrm-w3.svg" ">（母的口 w）母親的「母w@yi 『田卜戈』」框框 "
+
+#= y: 倉頡字母「卜」
+noback correct "40px-Cjrm-y0.svg" ">（卜卦的「卜y 」）"
+noback correct "40px-Cjrm-y1.svg" ">（一豎右邊一個短橫 y）（豎線右邊連著橫線 y）（豎線右連橫 y）"
+
+noback correct "40px-Cjrm-y2.svg" ">（一點一橫 y）（頭部 y）"
+noback correct "40px-Cjrm-y3.svg" ">（一個小點跟一橫 y）（一點一橫 y）"
+noback correct "40px-Cjrm-y4.svg" ">（極短橫與長橫 y）（一點一橫 y）"
+noback correct "40px-Cjrm-y5.svg" ">（短豎與一橫垂直 y）（一點一橫 y）文章的「文yk 『卜大』」叉叉的上面那種結構，終於的「於ysOY 『卜尸人卜』」右下方那兩個常點"
+
+noback correct "40px-Cjrm-y6.svg" ">（上下兩點 y）冬天的「冬heY 『竹水卜』」下面那兩點，（上下兩個短撇 y）"
+
+noback correct "40px-Cjrm-y7.svg" ">（啜字旁 y）"
+noback correct "40px-Cjrm-y8.svg" ">（跑馬旁 y）"
+noback correct "40px-Cjrm-y11.svg" ">（一點加綽字旁 y）"
+
+#D:\jk\gr 倉頡字根圖
+#====ending 輔助字形https://zh.wikibooks.org/zh-tw/%E5%80%89%E9%A0%A1%E8%BC%B8%E5%85%A5%E6%B3%95/%E8%BC%94%E5%8A%A9%E5%AD%97%E5%BD%A2
 
 #====no 可能沒有讀音的文字
 noback correct "𠮨" "_⠛⠵⠂rNHS "
@@ -11638,7 +12319,7 @@ noback correct "笆" "笆hAU "
 noback correct "帕" "帕lbHA "
 noback correct "帊" "帊lbAU "
 noback correct "倘" "倘oFBR "
-noback correct "得" "得hoAMi "
+noback correct "得" "得hoAMI "
 noback correct "㼒" "㼒hoAMH "
 noback correct "楚" "楚ddNYO "
 noback correct "椘" "椘ddINO "
@@ -12243,6 +12924,12 @@ noback correct "惩" "惩?hmp "
 noback correct "乘" "乘hdlP "
 noback correct "乗" "乗?hdt "
 noback correct "剩" "剩hpLN "
+noback correct "柃" "柃dOII⠀"
+noback correct "昤" "昤aOII⠀"
+noback correct "刢" "刢OIln "
+noback correct "坽" "坽gOII⠀"
+noback correct "呤" "呤rOII⠀"
+noback correct "阾" "阾nlOII2⠀"
 noback correct "領" "領oiMBC "
 noback correct "嶺" "嶺uOIC "
 noback correct "⺗" "⺗p0 "
@@ -12412,13 +13099,22 @@ noback correct "諔" "諔yrYFE "
 noback correct "訬" "訬yrFH "
 
 include zz-tw-cldr.ctb # 引入表情符號點字表
-# include D:/224nvda/louis/tables/zzchar.ctb # 引入詞解輔助摸讀
-#include zzchar.ctb # 引入詞解輔助摸讀
+####include D:/224nvda/louis/tables/zzchar.ctb # 引入詞解輔助摸讀
 
-# ending of zzh-tw---ncb_che.ctb 倉頡形義點字表
+# 處理 z,z 的朗讀與摸讀格式：
+#noback correct "_z,z," "_"
+noback correct "@z," "@"
+#include zzchar.ctb # 引入詞解輔助摸讀
+#include D:/224nvda/louis/tables/zzchar.ctb # 引入詞解輔助摸讀
+
+#include d:/fb_gra.ctb # 引入個資定義檔
+
+#ending of zzh-tw---ncb_che.ctb: 台灣形義點字
 # Copyright (C) 笑笑歌 <crazy@mail.batol.net>
 
-#==== bcj start
+
+
+#start
 # Taiwanese bopomofo braille
 #
 #  Copyright (C) 2008-2017 Coscell Kao <coscell@gmail.com>
@@ -66229,4 +66925,3 @@ noback context _1"\x9F9C"["\x8332"] @245-156-2
 # \x9F9C\x88C2 13-256-3-14-346-5
 noback context ["\x9F9C"]"\x88C2" @13-256-3
 #end Han character rules
-
