@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: zwxybrl 26.04\n"
+"Project-Id-Version: zwxybrl 26.12\n"
 "Report-Msgid-Bugs-To: nvda-translations@groups.io\n"
-"POT-Creation-Date: 2026-04-29 00:42+0800\n"
-"PO-Revision-Date: 2026-04-29 00:48+0800\n"
+"POT-Creation-Date: 2026-12-14 01:47+0800\n"
+"PO-Revision-Date: 2026-12-14 02:03+0800\n"
 "Last-Translator: \n"
 "Language-Team: NVDA-Taiwan Volunteers Team\n"
 "Language: zh_TW\n"
@@ -18,11 +18,11 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Generator: Poedit 3.9\n"
 
-#: addon\globalPlugins\zwxybrl\__init__.py:54
+#: addon\globalPlugins\zwxybrl\__init__.py:60
 msgid "Quickly switches between XingYi braille and the current braille"
 msgstr "快速在形義點字與目前的點字之間切換"
 
-#: addon\globalPlugins\zwxybrl\__init__.py:68
+#: addon\globalPlugins\zwxybrl\__init__.py:74
 #, python-brace-format
 msgid "The braille output translation table has been changed to: {0}"
 msgstr "點字輸出轉譯表已經改變成：{0}"
@@ -30,8 +30,7 @@ msgstr "點字輸出轉譯表已經改變成：{0}"
 #. Add-on summary, usually the user visible name of the addon.
 #. Translators: Summary for this add-on
 #. to be shown on installation and add-on information found in Add-ons Manager.
-#. Translators: Name of the XingYi braille translation table
-#: buildVars.py:23 buildVars.py:94
+#: buildVars.py:23
 msgid "Chinese XingYi Braille"
 msgstr "中文形義點字"
 
@@ -42,3 +41,35 @@ msgid ""
 "A set of braille tables and character descriptions enabling users to read/"
 "write Chinese by structure and meaning."
 msgstr "點字轉譯表跟字元解釋的組合，讓使用者可以靠著字形與字義來讀寫中文。"
+
+#. Translators: Name of the Chinese (Taiwan) Cangjie XingYi braille translation table
+#: buildVars.py:94
+msgid "Chinese (Taiwan) Cangjie XingYi Braille"
+msgstr "中文（台灣）倉頡形義點字"
+
+#. Translators: Name of the Chinese (Taiwan) Cangjie XingYi (with character descriptions help) braille translation table
+#: buildVars.py:101
+msgid ""
+"Chinese (Taiwan) Cangjie XingYi Braille (with character descriptions help)"
+msgstr "中文（台灣）倉頡形義點字（附加詞解輔助）"
+
+#. Translators: Name of the Chinese (Taiwan) Cangjie XingYi (without phonetic symbols) braille translation table
+#: buildVars.py:108
+msgid "Chinese (Taiwan) Cangjie XingYi Braille (without phonetic symbols)"
+msgstr "中文（台灣）倉頡形義點字（去除注音）"
+
+#. Translators: Name of the Chinese (Hong Kong) Cangjie XingYi braille translation table
+#: buildVars.py:115
+msgid "Chinese (Hong Kong) Cangjie XingYi Braille"
+msgstr "中文（香港）倉頡形義點字"
+
+#. Translators: Name of the Chinese (Hong Kong) Cangjie XingYi (with character descriptions help) braille translation table
+#: buildVars.py:122
+msgid ""
+"Chinese (Hong Kong) Cangjie XingYi Braille (with character descriptions help)"
+msgstr "中文（香港）倉頡形義點字（附加詞解輔助）"
+
+#. Translators: Name of the Chinese (Hong Kong) Cangjie XingYi (without phonetic symbols) braille translation table
+#: buildVars.py:129
+msgid "Chinese (Hong Kong) Cangjie XingYi Braille (without phonetic symbols)"
+msgstr "中文（香港）倉頡形義點字（去除拼音）"
