@@ -90,8 +90,43 @@ markdownExtensions = []
 # input (shown in input table list).
 brailleTables = {
 	"zzh-tw---ncb_che.ctb": {
-		# Translators: Name of the XingYi braille translation table
-		"displayName": _("Chinese XingYi Braille"),
+		# Translators: Name of the Chinese (Taiwan) Cangjie XingYi braille translation table
+		"displayName": _("Chinese (Taiwan) Cangjie XingYi Braille"),
+		"contracted": False,
+		"output": True,
+		"input": False,
+	},
+	"zzh-tw---char.ctb": {
+		# Translators: Name of the Chinese (Taiwan) Cangjie XingYi (with character descriptions help) braille translation table
+		"displayName": _("Chinese (Taiwan) Cangjie XingYi Braille (with character descriptions help)"),
+		"contracted": False,
+		"output": True,
+		"input": False,
+	},
+	"zzh-tw-novois.ctb": {
+		# Translators: Name of the Chinese (Taiwan) Cangjie XingYi (without phonetic symbols) braille translation table
+		"displayName": _("Chinese (Taiwan) Cangjie XingYi Braille (without phonetic symbols)"),
+		"contracted": False,
+		"output": True,
+		"input": False,
+	},
+	"zzh-hk---ncb_che.ctb": {
+		# Translators: Name of the Chinese (Hong Kong) Cangjie XingYi braille translation table
+		"displayName": _("Chinese (Hong Kong) Cangjie XingYi Braille"),
+		"contracted": False,
+		"output": True,
+		"input": False,
+	},
+	"zzh-hk---char.ctb": {
+		# Translators: Name of the Chinese (Hong Kong) Cangjie XingYi (with character descriptions help) braille translation table
+		"displayName": _("Chinese (Hong Kong) Cangjie XingYi Braille (with character descriptions help)"),
+		"contracted": False,
+		"output": True,
+		"input": False,
+	},
+	"zzh-hk-novois.ctb": {
+		# Translators: Name of the Chinese (Hong Kong) Cangjie XingYi (without phonetic symbols) braille translation table
+		"displayName": _("Chinese (Hong Kong) Cangjie XingYi Braille (without phonetic symbols)"),
 		"contracted": False,
 		"output": True,
 		"input": False,
