@@ -18,12 +18,18 @@ addonHandler.initTranslation()
 xybrl_bimap = {
     "zh-tw.ctb": "zzh-tw---ncb_che.ctb",
     "zzh-tw---ncb_che.ctb": "zh-tw.ctb",
+    "zzh-tw---char.ctb": "zh-tw.ctb",
+    "zzh-tw-novois.ctb": "zh-tw.ctb",
+    "zh-hk.ctb": "zzh-hk---ncb_che.ctb",
+    "zzh-hk---ncb_che.ctb": "zh-hk.ctb",
+    "zzh-hk---char.ctb": "zh-hk.ctb",
+    "zzh-hk-novois.ctb": "zh-hk.ctb",
 }
 
 class CustomCharacterDescriptions(characterProcessing.CharacterDescriptions):
     def __init__(self, locale: str):
         old_appDir = globalVars.appDir
-        if locale == "zh_TW":
+        if locale in ("zh_TW", "zh_HK"):
             globalVars.appDir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
             log.info(f"Read {locale} character descriptions from: {globalVars.appDir}")
         try:
@@ -37,7 +43,7 @@ class CustomLocaleDataMap(characterProcessing.LocaleDataMap):
         self._xyCharDescLocaleDataMap = characterProcessing.LocaleDataMap(CustomCharacterDescriptions)
     def fetchLocaleData(self, locale: str, *args, **kwargs):
         try:
-            if locale == "zh_TW" and braille.handler.table in map(getBRLtable, set(xybrl_bimap) - {"zh-tw.ctb"}):
+            if locale in ("zh_TW", "zh_HK") and braille.handler.table in map(getBRLtable, set(xybrl_bimap) - {"zh-tw.ctb", "zh-hk.ctb"}):
                 return self._xyCharDescLocaleDataMap.fetchLocaleData(locale, *args, **kwargs)
         except:
             log.error("Failed to read XingYi character descriptions", exc_info=True)
