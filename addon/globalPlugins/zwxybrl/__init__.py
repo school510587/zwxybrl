@@ -31,7 +31,10 @@ class CustomCharacterDescriptions(characterProcessing.CharacterDescriptions):
         old_appDir = globalVars.appDir
         if locale in ("zh_TW", "zh_HK"):
             globalVars.appDir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-            log.info(f"Read {locale} character descriptions from: {globalVars.appDir}")
+            if locale != "zh_TW":
+                log.info(f"Before loading character descriptions, set locale from {locale} to zh_TW")
+                locale = "zh_TW"
+            log.info(f"Read unified character descriptions from: {globalVars.appDir}")
         try:
             super().__init__(locale)
         finally:
@@ -44,12 +47,15 @@ class CustomLocaleDataMap(characterProcessing.LocaleDataMap):
     def fetchLocaleData(self, locale: str, *args, **kwargs):
         try:
             if locale in ("zh_TW", "zh_HK") and braille.handler.table in map(getBRLtable, set(xybrl_bimap) - {"zh-tw.ctb", "zh-hk.ctb"}):
-                return self._xyCharDescLocaleDataMap.fetchLocaleData(locale, *args, **kwargs)
+                return self._xyCharDescLocaleDataMap.fetchLocaleData("zh_TW", *args, **kwargs)
         except:
             log.error("Failed to read XingYi character descriptions", exc_info=True)
         return super().fetchLocaleData(locale, *args, **kwargs)
     def invalidateLocaleData(self, locale: str, *args, **kwargs):
-        self._xyCharDescLocaleDataMap.invalidateLocaleData(locale, *args, **kwargs)
+        try:
+            self._xyCharDescLocaleDataMap.invalidateLocaleData("zh_TW", *args, **kwargs)
+        except:
+            log.error("Failed to invalidate locale data", exc_info=True)
         return super().invalidateLocaleData(locale, *args, **kwargs)
 
 class GlobalPlugin(globalPluginHandler.GlobalPlugin):
