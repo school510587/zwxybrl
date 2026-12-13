@@ -25,7 +25,7 @@ addon_info = {
 	# Translators: Long description to be shown for this add-on on add-on information from add-ons manager
 	"addon_description": _("""A set of braille tables and character descriptions enabling users to read/write Chinese by structure and meaning."""),
 	# version
-	"addon_version": "26.04",
+	"addon_version": "26.12",
 	# Author(s)
 	"addon_author": "笑笑鴿 <crazy@mail.batol.net>, Bo-Cheng Jhan <school510587@yahoo.com.tw>, and others",
 	# URL for the add-on documentation support
